@@ -1,1 +1,12 @@
 Welcome to the LostOdysseyRecomp wiki!
+
+<!-- LO-MODS:BEGIN -->
+## Modding
+
+- [Modding](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding)
+- [Creating Mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods)
+- [Modding API](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API)
+- [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2)
+- [Runtime Texture Replacement](https://github.com/freefrank/LostOdysseyRecomp/wiki/Runtime-Texture-Replacement)
+- [Modding Validation](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-Validation)
+<!-- LO-MODS:END -->
