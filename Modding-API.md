@@ -1,4 +1,4 @@
-> Source: [5a070e610d88](https://github.com/freefrank/LostOdysseyRecomp/blob/5a070e610d88a5faae986481f63de361ffa5e1c4/docs/wiki/Modding-API.md). Check the source page for feature scope.
+> Source: [aa49e7c8b4d9](https://github.com/freefrank/LostOdysseyRecomp/blob/aa49e7c8b4d975e1ba99fb85f2ccc3e2f0c68669/docs/wiki/Modding-API.md). Check the source page for feature scope.
 
 # Modding API v1
 
