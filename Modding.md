@@ -1,4 +1,4 @@
-> Source: [fe89910300b9](https://github.com/freefrank/LostOdysseyRecomp/blob/fe89910300b92a59006924987e8586ba157cc20c/docs/wiki/Modding.md). Check the source page for feature scope.
+> Source: [9dabcf74d2d4](https://github.com/freefrank/LostOdysseyRecomp/blob/9dabcf74d2d4bd38469483e730a10b3712664cc9/docs/wiki/Modding.md). Check the source page for feature scope.
 
 # Modding LostOdysseyRecomp
 
@@ -19,7 +19,7 @@ Mods do not modify `LO.fpi`, FPD archives or other imported game files. Mod pack
 
 ## Start here
 
-[Create and install a mod](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods) explains the manifest-to-PNG-to-ZIP workflow. [API reference](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API) defines identities, resolution, the binary image format and extension points. [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2) describes the external-manager contract and its current limitations. [Validation](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-Validation) separates automated checks from game/MO2 acceptance. [Runtime texture replacement](https://github.com/freefrank/LostOdysseyRecomp/wiki/Runtime-Texture-Replacement) records the remaining general GPU work.
+[Create and install a mod](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods) explains the manifest-to-PNG-to-ZIP workflow. [API reference](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API) defines identities, resolution, the binary image format and extension points. [Asset inventory](https://github.com/freefrank/LostOdysseyRecomp/wiki/Asset-Inventory) explains the read-only four-disc resource catalog and its counting limits. [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2) describes the external-manager contract and its current limitations. [Validation](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-Validation) separates automated checks from game/MO2 acceptance. [Runtime texture replacement](https://github.com/freefrank/LostOdysseyRecomp/wiki/Runtime-Texture-Replacement) records the remaining general GPU work.
 
 ## Installation essentials
 

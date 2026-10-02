@@ -8,4 +8,5 @@
 - [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2)
 - [Runtime Texture Replacement](https://github.com/freefrank/LostOdysseyRecomp/wiki/Runtime-Texture-Replacement)
 - [Modding Validation](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-Validation)
+- [Asset Inventory](https://github.com/freefrank/LostOdysseyRecomp/wiki/Asset-Inventory)
 <!-- LO-MODS:END -->
