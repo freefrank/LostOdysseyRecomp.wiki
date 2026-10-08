@@ -1,4 +1,4 @@
-> Source: [c3bce0851b4e](https://github.com/freefrank/LostOdysseyRecomp/blob/c3bce0851b4e9f786050b3f656a85ba567a48663/docs/wiki/Runtime-Texture-Replacement.md). Check the source page for feature scope.
+> Source: [59e9e66c6820](https://github.com/freefrank/LostOdysseyRecomp/blob/59e9e66c6820c19376d1ebd5cc6edbbf6ffdba8d/docs/wiki/Runtime-Texture-Replacement.md). Check the source page for feature scope.
 
 # General runtime texture replacement: remaining work
 
