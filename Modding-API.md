@@ -1,4 +1,4 @@
-> Source: [a4aa80ffd56a](https://github.com/freefrank/LostOdysseyRecomp/blob/a4aa80ffd56a82bc274b1820fc3c1973bc7d719f/docs/wiki/Modding-API.md). Check the source page for feature scope.
+> Source: [4a9b18beee2b](https://github.com/freefrank/LostOdysseyRecomp/blob/4a9b18beee2b812a9924e39d3034b6901e6a09c6/docs/wiki/Modding-API.md). Check the source page for feature scope.
 
 # Modding API v1
 
@@ -125,6 +125,8 @@ Type 2 stores a complete DDS file with block-compressed levels:
 - Levels the device cannot address as whole blocks are dropped, as for the original uploads.
 
 The game replaces only uploads it can match safely. These are tiled 2D base levels in the formats above, with a shorter side over 16 texels. Render targets, resolved surfaces, movie frames and the controller-prompt atlas are never replaced. Shaders keep seeing the original texture size, so a larger replacement samples like the original at a higher resolution.
+
+Replacement files are read on a background thread. A texture shows the original until its file has been read, usually a few frames later, and then switches to the replacement. `LO_MODS_TEXTURE_SYNC=1` reads each file during the upload instead, so the replacement shows in the first frame but large files on a slow disk stall the game.
 
 ## Trusted providers and future consumers
 
