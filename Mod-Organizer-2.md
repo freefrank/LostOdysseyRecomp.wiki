@@ -1,4 +1,4 @@
-> Source: [0e150f14a3c2](https://github.com/freefrank/LostOdysseyRecomp/blob/0e150f14a3c2cb1f88b167a5d7d2ac4ca4e7eb78/docs/wiki/Mod-Organizer-2.md). Check the source page for feature scope.
+> Source: [561dcde33e23](https://github.com/freefrank/LostOdysseyRecomp/blob/561dcde33e235ce0c24413117d4751a02972297e/docs/wiki/Mod-Organizer-2.md). Check the source page for feature scope.
 
 # Mod Organizer 2
 
@@ -12,6 +12,16 @@ LostOdysseyRecomp has a Mod Organizer 2 (MO2) game plugin. MO2 maps the mods you
 4. Install mod archives with MO2's install button, enable them, and start the game with MO2's **Run** button. Restart the game after you change mods.
 
 Both package layouts made by `lo_mod.py pack` install as they are. The plugin removes the outer `mods/` folder of those ZIPs, so the archive's contents land in the game's `mods/`.
+
+## Export the original artwork
+
+An optional tool plugin adds **Tools > Export Lost Odyssey assets**.
+
+1. Download [lostodysseyrecomp_export.py](https://github.com/freefrank/LostOdysseyRecomp/blob/main/tools/modding/mo2/lostodysseyrecomp_export.py) and put it in `<MO2>/plugins/` (not in `basic_games`). Restart MO2.
+2. With a Lost Odyssey Recomp instance open, choose the tool, pick a new or empty output folder, tick Textures and/or Movies, optionally enter a filter, and press **Start**.
+3. When it finishes, open the folder. See [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods) for the layout and how to start a mod from an exported texture.
+
+The export runs the game program directly in the game folder, outside MO2's virtual file system, and reads your own game data. Keep the result for reference; do not redistribute it.
 
 ## Which mod wins
 

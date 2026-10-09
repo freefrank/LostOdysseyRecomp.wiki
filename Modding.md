@@ -1,4 +1,4 @@
-> Source: [0e150f14a3c2](https://github.com/freefrank/LostOdysseyRecomp/blob/0e150f14a3c2cb1f88b167a5d7d2ac4ca4e7eb78/docs/wiki/Modding.md). Check the source page for feature scope.
+> Source: [561dcde33e23](https://github.com/freefrank/LostOdysseyRecomp/blob/561dcde33e235ce0c24413117d4751a02972297e/docs/wiki/Modding.md). Check the source page for feature scope.
 
 # Modding LostOdysseyRecomp
 
@@ -13,6 +13,7 @@ These pages document the API v1 implementation developed in PR #68. A published 
 | Arbitrary textures drawn by the guest game | Not wired into the GPU upload path. Packaging a manifest row does not make that texture replaceable in-game. |
 | Font files/metrics, models and movies | Resource kinds and provider extension points reserved; no runtime consumers yet. |
 | External manager overlay | Implemented deterministic paths and isolated resolution mode. |
+| Exporting original artwork | `LostOdysseyRecomp.exe --export-assets <folder>` writes your game's textures (PNG plus `index.csv` with mod keys) and movies, also from an MO2 tool. Reference only; see [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods). |
 | Mod Organizer 2 | Game plugin in `tools/modding/mo2`; MO2 maps mods onto `mods/`. See [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2). |
 
 Mods do not modify `LO.fpi`, FPD archives or other imported game files. Mod packages contain data, not automatically loaded native libraries.

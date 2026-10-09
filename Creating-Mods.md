@@ -1,4 +1,4 @@
-> Source: [0e150f14a3c2](https://github.com/freefrank/LostOdysseyRecomp/blob/0e150f14a3c2cb1f88b167a5d7d2ac4ca4e7eb78/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
+> Source: [561dcde33e23](https://github.com/freefrank/LostOdysseyRecomp/blob/561dcde33e235ce0c24413117d4751a02972297e/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
 
 # Creating and installing image mods
 
@@ -18,6 +18,31 @@ python tools/modding/lo_mod.py catalog --database catalog.sqlite --runtime-only 
 The catalog labels the native settings atlas `UI_MAIN_00` and a native font-page candidate consumer for the `Maru23`, `LocTit1` and `Abc` font owners. Native font references are not indexed as complete runtime support: `init` rejects the font-page candidates by default, and catalog output must not be read as proof that 63 font resources are already replaceable. Other catalog entries are marked `no_runtime_consumer`; `--allow-unwired` is an explicit experimental escape hatch.
 
 Select the package for the language used by the game. `int`, `chi`, `jpn`, `kor` and `sch` are separate localized package namespaces.
+
+## 1b. Export the original artwork (optional)
+
+The game can export its own textures and movies from your game data as a starting point. The export is for your reference only: it comes from your copy of the game and must not be redistributed or bundled in a mod.
+
+```sh
+LostOdysseyRecomp.exe --export-assets my-export --export-kinds textures,movies --export-filter UI_MAIN
+```
+
+The output folder must not exist or must be empty. `--export-kinds` (default: both) and `--export-filter` (only names containing the text) are optional. No window opens; the program prints progress and exits (exit code 1 on a fatal error). With [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2), the **Export Lost Odyssey assets** tool in the Tools menu does the same from a dialog.
+
+```text
+my-export/textures/<package path>/<object>.<export index>.png
+my-export/textures/index.csv        key,file,width,height,format
+my-export/movies/<name>.wmv         original videos, unchanged
+my-export/export-summary.txt
+```
+
+`index.csv` holds the mod key of every texture, so no catalog is needed. Select one texture and copy its PNG into a new mod:
+
+```sh
+python tools/modding/lo_mod.py init --export-index my-export/textures/index.csv --object UI_MAIN_00 --package bin/xenon/loc/int/menu/rpmenurescommon_int.xxx --id my-menu --output my-menu/mod.json
+```
+
+This writes `mod.json` and copies the PNG to `my-menu/art/<object>.png` (use `--image` to pick another path inside the mod folder). It never overwrites an existing file, and it follows the same consumer rule as `--database`: only confirmed consumers such as `UI_MAIN_00` unless you pass `--allow-unwired`. Edit the copied PNG, then continue with step 3. Today only the native settings-menu atlas and font pages are replaceable in-game; other exported textures are reference material until the general texture path exists.
 
 ## 2. Prepare artwork and a specification
 
