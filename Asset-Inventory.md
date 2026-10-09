@@ -1,4 +1,4 @@
-> Source: [17ff7d872915](https://github.com/freefrank/LostOdysseyRecomp/blob/17ff7d872915937524b5fd68c4bf4efb089486dd/docs/wiki/Asset-Inventory.md). Check the source page for feature scope.
+> Source: [bae6ef256866](https://github.com/freefrank/LostOdysseyRecomp/blob/bae6ef2568664e19e14072b7e428697bc41e57f5/docs/wiki/Asset-Inventory.md). Check the source page for feature scope.
 
 # 资源统计 / Asset inventory
 
