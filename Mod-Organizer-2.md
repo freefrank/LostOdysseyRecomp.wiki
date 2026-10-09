@@ -1,4 +1,4 @@
-> Source: [bae6ef256866](https://github.com/freefrank/LostOdysseyRecomp/blob/bae6ef2568664e19e14072b7e428697bc41e57f5/docs/wiki/Mod-Organizer-2.md). Check the source page for feature scope.
+> Source: [ae84cf7eb5f0](https://github.com/freefrank/LostOdysseyRecomp/blob/ae84cf7eb5f0e34cb5ab716e0a38cdae0cd9eed3/docs/wiki/Mod-Organizer-2.md). Check the source page for feature scope.
 
 # Mod Organizer 2
 

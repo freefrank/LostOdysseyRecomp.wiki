@@ -1,8 +1,8 @@
-> Source: [bae6ef256866](https://github.com/freefrank/LostOdysseyRecomp/blob/bae6ef2568664e19e14072b7e428697bc41e57f5/docs/wiki/Runtime-Texture-Replacement.md). Check the source page for feature scope.
+> Source: [ae84cf7eb5f0](https://github.com/freefrank/LostOdysseyRecomp/blob/ae84cf7eb5f0e34cb5ab716e0a38cdae0cd9eed3/docs/wiki/Runtime-Texture-Replacement.md). Check the source page for feature scope.
 
 # General runtime texture replacement: remaining work
 
-> Update 2026-10-09: textures drawn by the game are now replaced at upload by fingerprint from LOTEX2 files, including larger ones (see [Modding API](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API) and `docs/notes/texture-import-research.zh-CN.md`). Still open: block-compressed payloads, a video memory budget, devices without BC support, and shimmer where the game samples only the top level. The rest of this page is the earlier plan.
+> Update 2026-10-09: textures drawn by the game are now replaced at upload by fingerprint from LOTEX2 files, including larger ones (see [Modding API](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API) and `docs/notes/texture-import-research.zh-CN.md`). Payloads can be uncompressed RGBA8 or block-compressed DDS (BC1/BC3/BC4/BC7). Across 86 disc-1 field maps and 19 battles, 98.1% of eligible uploads matched an exported texture. Still open: a video memory budget, textures on devices without BC support (they keep the originals), and shimmer where the game samples only the top level. The rest of this page is the earlier plan.
 
 ## Implemented versus pending
 
