@@ -1,4 +1,4 @@
-> Source: [8d33c146e9f1](https://github.com/freefrank/LostOdysseyRecomp/blob/8d33c146e9f1800493b4bc02d3be97d4fbf4cb7d/docs/wiki/Modding.md). Check the source page for feature scope.
+> Source: [0e150f14a3c2](https://github.com/freefrank/LostOdysseyRecomp/blob/0e150f14a3c2cb1f88b167a5d7d2ac4ca4e7eb78/docs/wiki/Modding.md). Check the source page for feature scope.
 
 # Modding LostOdysseyRecomp
 
@@ -13,18 +13,18 @@ These pages document the API v1 implementation developed in PR #68. A published 
 | Arbitrary textures drawn by the guest game | Not wired into the GPU upload path. Packaging a manifest row does not make that texture replaceable in-game. |
 | Font files/metrics, models and movies | Resource kinds and provider extension points reserved; no runtime consumers yet. |
 | External manager overlay | Implemented deterministic paths and isolated resolution mode. |
-| Turnkey MO2 game support | No bundled MO2 game plugin. Real MO2/USVFS acceptance remains required. |
+| Mod Organizer 2 | Game plugin in `tools/modding/mo2`; MO2 maps mods onto `mods/`. See [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2). |
 
 Mods do not modify `LO.fpi`, FPD archives or other imported game files. Mod packages contain data, not automatically loaded native libraries.
 
 ## Start here
 
-[Create and install a mod](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods) explains the manifest-to-PNG-to-ZIP workflow. [API reference](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API) defines identities, resolution, the binary image format and extension points. [Asset inventory](https://github.com/freefrank/LostOdysseyRecomp/wiki/Asset-Inventory) explains the read-only four-disc resource catalog and its counting limits. [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2) describes the external-manager contract and its current limitations. [Validation](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-Validation) separates automated checks from game/MO2 acceptance. [Runtime texture replacement](https://github.com/freefrank/LostOdysseyRecomp/wiki/Runtime-Texture-Replacement) records the remaining general GPU work.
+[Create and install a mod](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods) explains the manifest-to-PNG-to-ZIP workflow. [API reference](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API) defines identities, resolution, the binary image format and extension points. [Asset inventory](https://github.com/freefrank/LostOdysseyRecomp/wiki/Asset-Inventory) explains the read-only four-disc resource catalog and its counting limits. [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2) covers MO2 setup and which mod wins. [Validation](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-Validation) separates automated checks from game/MO2 acceptance. [Runtime texture replacement](https://github.com/freefrank/LostOdysseyRecomp/wiki/Runtime-Texture-Replacement) records the remaining general GPU work.
 
 ## Installation essentials
 
 The portable layout uses `mods/` next to the executable. Other layouts use the application's data directory plus `mods/`. Set `LO_MODS_DIR` to an absolute path to choose an explicit root. ZIPs produced by the packer contain a top-level `mods/` folder; deploy the contents of that folder into the selected root, without adding another `mods/` level.
 
-Restart after changing installed mods. Host integrations may call `modding::Reload()`, but there is no file watcher or player-facing reload button in this implementation. `LO_MODS=0` disables every replacement, including trusted providers.
+With Mod Organizer 2, install packages through MO2 instead; see [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2). Restart after changing installed mods. Host integrations may call `modding::Reload()`, but there is no file watcher or player-facing reload button in this implementation. `LO_MODS=0` disables every replacement, including trusted providers.
 
 Use only artwork you may distribute. Do not bundle the original game archives, executable, extraction catalog or unrelated extracted artwork with a mod.

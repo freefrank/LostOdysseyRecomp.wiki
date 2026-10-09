@@ -1,4 +1,4 @@
-> Source: [8d33c146e9f1](https://github.com/freefrank/LostOdysseyRecomp/blob/8d33c146e9f1800493b4bc02d3be97d4fbf4cb7d/docs/wiki/Modding-Validation.md). Check the source page for feature scope.
+> Source: [0e150f14a3c2](https://github.com/freefrank/LostOdysseyRecomp/blob/0e150f14a3c2cb1f88b167a5d7d2ac4ca4e7eb78/docs/wiki/Modding-Validation.md). Check the source page for feature scope.
 
 # Modding validation
 
@@ -32,7 +32,15 @@ A synthetic payload test proves the wire contract and loader behavior. It does n
 
 ## External-manager acceptance
 
-Follow [MO2 acceptance](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2). Real VFS mounting, order changes and disable restoration require a real managed game process. Materialized overlays on Linux/Steam Deck are a separate deployment path.
+Set up MO2 as described in [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2), then use two overlay packages with different artwork for the same native-menu key:
+
+1. Start the game from MO2 and check the `mods:` log line shows `overlay folder: yes`, then that the menu shows the winning mod's artwork.
+2. Swap the two mods in MO2's order and restart: the other artwork appears.
+3. Disable both and restart: the original artwork returns.
+4. Install a standalone package through MO2 and check its id in the `mods:` line. With `--mods-mode overlay` in the executable's arguments it is ignored.
+5. Start the game once without MO2 and check that only files really in `mods/` load.
+
+Repeat once from a game folder with a non-ASCII path. Linux and Steam Deck use copied or symlinked files instead of a virtual file system.
 
 ## Wiki publication
 
