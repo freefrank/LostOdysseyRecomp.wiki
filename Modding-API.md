@@ -1,4 +1,4 @@
-> Source: [fa2b9b918ff6](https://github.com/freefrank/LostOdysseyRecomp/blob/fa2b9b918ff6fd75cdaca16e05e2cc94d9dff9de/docs/wiki/Modding-API.md). Check the source page for feature scope.
+> Source: [e66376efbfbe](https://github.com/freefrank/LostOdysseyRecomp/blob/e66376efbfbe27b0964cbb4802545f3020abdef5/docs/wiki/Modding-API.md). Check the source page for feature scope.
 
 # Modding API v1
 
@@ -140,6 +140,8 @@ Translations replace the game's text file by file, by **key**, in the JSON files
 - Keys name the place that shows a string (a text ID such as `id.9104`, a record field, a message index, a line), so places that share one string in the original can be translated differently.
 
 When the game opens an archive or index of a disc or DLC folder, every translated text file of that folder is rebuilt with its translation and served from memory, and the index points the game at the rebuilt copies. DLC copies of a file (for example `namedata.bin` with DLC installed) take the same translation file. Changes need a restart. The log reports `[mods] text: N translated files in <folder> (F failed; K translation keys this copy does not have)`; a file that fails keeps its original text. Keys a copy does not have are normal when a translation made from the DLC copy of a file also applies to the disc copy.
+
+A **language pack** is a folder in the mods root with a `language.ini` and a `text/` folder in the export's `text/` layout (`<folder>/text/<member path>.json`). `language.ini` holds `id=` (letters, digits, `-`, `_`, `.`; compared in lower case), `name=` (UTF-8, up to 64 bytes, shown in Settings) and `base=` (the three-letter language code it translates: `int`, `jpn`, `deu`, `fra`, `spa`, `ita`, `kor`, `chi` or `sch`); `#` and `;` start comments. `LanguagePacks()` lists the packs, in every mode while mods are enabled; a repeated `id` keeps the first folder by name and logs a diagnostic. Settings lists each pack whose base the edition has after the edition's own languages and stores the choice as `game_language_pack=<id>` beside `game_language=<base ID>` in `settings.ini`. The game runs as the base language. Only the selected pack applies: `ListTexts(pack)` gives its files, and each replaces any other translation of the same member path. The log reports `mods: language pack <id> (<name>, base <code>) in <folder>` at startup.
 
 Text has to use characters the game's font for that language has. The English (`int`) fonts cover ASCII and Latin-1 except `¤¥¦§¬¯±µ¶·¸¼½¾Ð×Þð÷þÿ`, plus `Œœ–—―‘’‚“”„…‹›€™←→∞★☆♪`. The credits font lacks `–`.
 
