@@ -1,4 +1,4 @@
-> Source: [00ba6bf7521a](https://github.com/freefrank/LostOdysseyRecomp/blob/00ba6bf7521af418310f77e7ac5c58617ec54141/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
+> Source: [fa2b9b918ff6](https://github.com/freefrank/LostOdysseyRecomp/blob/fa2b9b918ff6fd75cdaca16e05e2cc94d9dff9de/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
 
 # Creating and installing image mods
 
@@ -27,7 +27,7 @@ The game can export its own textures, movies and text from your game data as a s
 LostOdysseyRecomp.exe --export-assets my-export --export-kinds textures,movies --export-filter UI_MAIN
 ```
 
-The output folder must not exist or must be empty. `--export-kinds` (`textures`, `movies`, `text`, or `fingerprints` for the texture index without PNG files; default: textures, movies and text) and `--export-filter` (only names containing the text) are optional. No window opens; the program prints progress and exits (exit code 1 on a fatal error). With [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2), the **Export Lost Odyssey assets** tool in the Tools menu does the same from a dialog.
+The output folder must not exist or must be empty. `--export-kinds` (`textures`, `movies`, `text`, or `fingerprints` for the texture index without PNG files; default: textures, movies and text) and `--export-filter` (only names containing the text) are optional. No window opens; the program prints progress and exits (exit code 1 on a fatal error). With [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2#export-the-original-assets), the **Export Lost Odyssey assets** tool does the same from a window; that page has step-by-step instructions.
 
 ```text
 my-export/textures/<package path>/<object>.<export index>.png
