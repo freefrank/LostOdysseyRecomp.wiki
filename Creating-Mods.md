@@ -1,4 +1,4 @@
-> Source: [0b1ae8d40945](https://github.com/freefrank/LostOdysseyRecomp/blob/0b1ae8d40945b3ccf863636bdc0b78f9a75bf0cb/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
+> Source: [44665338f9c9](https://github.com/freefrank/LostOdysseyRecomp/blob/44665338f9c9d36d33ba63fea06b258a9d519468/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
 
 # Creating and installing image mods
 
@@ -27,6 +27,8 @@ description=One line about the mod.
 The game finds the files under `overlay/` by name, so `mod.ini` needs no file list. `name`, `version`, `author` and `description` are optional. `texture-pack --layout standalone` and `pack` (its default layout) write this layout. A translation that adds a new language is a language pack instead, a folder with a `language.ini` ([1e](#1e-translate-the-games-text-experimental)); both kinds of folder sit side by side in `mods/`.
 
 Zip it with `mods/` at the top of the archive: `mods/<id>/mod.ini`, `mods/<id>/overlay/...`. Players extract the archive into the game folder; Mod Organizer 2 installs it as it is. Mod folders never conflict with each other. When two of them replace the same file, the in-game mod order decides, then `priority` in `mod.ini` (see [Modding API](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API#order-and-mod-listini)). Changes take effect after a restart.
+
+Players manage installed mods in Settings → System → Mods: it shows each mod's `name`, `version` and `author`, turns it on or off and moves it up or down (LB / RB); the selected mod's `description` and folder appear in the help line. A broken `mod.ini` shows there with its first problem.
 
 To turn a top-level `overlay/` folder (an overlay pack) into a mod folder without packing it again:
 
