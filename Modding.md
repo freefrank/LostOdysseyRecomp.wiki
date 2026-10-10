@@ -1,4 +1,4 @@
-> Source: [4a9b18beee2b](https://github.com/freefrank/LostOdysseyRecomp/blob/4a9b18beee2b812a9924e39d3034b6901e6a09c6/docs/wiki/Modding.md). Check the source page for feature scope.
+> Source: [4ae7ba1f8eae](https://github.com/freefrank/LostOdysseyRecomp/blob/4ae7ba1f8eae678cbc6ee7190b43208311c07c00/docs/wiki/Modding.md). Check the source page for feature scope.
 
 # Modding LostOdysseyRecomp
 
@@ -13,7 +13,7 @@ These pages document the API v1 implementation developed in PR #68. A published 
 | Textures drawn by the game | Replaced at upload by fingerprint from `.lotex2` files, at the original size or 2x/4x/8x larger (experimental; uncompressed RGBA8 or BC1/BC4/BC7 DDS). See [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods) and [Modding API](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API). |
 | Font files/metrics, models and movies | Resource kinds and provider extension points reserved; no runtime consumers yet. |
 | External manager overlay | Implemented deterministic paths and isolated resolution mode. |
-| Exporting original artwork | `LostOdysseyRecomp.exe --export-assets <folder>` writes your game's textures (PNG plus `index.csv` with mod keys) and movies, also from an MO2 tool. Reference only; see [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods). |
+| Exporting original artwork | `LostOdysseyRecomp.exe --export-assets <folder>` writes your game's textures (PNG plus `index.csv` with mod keys), movies and text (JSON per game text file, the starting point for translations), also from an MO2 tool. Reference only; see [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods). |
 | Mod Organizer 2 | Game plugin in `tools/modding/mo2`; MO2 maps mods onto `mods/`. See [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2). |
 
 Mods do not modify `LO.fpi`, FPD archives or other imported game files. Mod packages contain data, not automatically loaded native libraries.
