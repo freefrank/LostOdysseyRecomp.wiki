@@ -1,4 +1,4 @@
-> Source: [5f5a900bd764](https://github.com/freefrank/LostOdysseyRecomp/blob/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/Modding.md). Check the source page for feature scope.
+> Source: [75c6a508b173](https://github.com/freefrank/LostOdysseyRecomp/blob/75c6a508b17327b7f0d18ebe43559dd33224d086/docs/wiki/Modding.md). Check the source page for feature scope.
 
 # Modding LostOdysseyRecomp
 
@@ -34,7 +34,7 @@ To remove the pack, delete `mods\hd-textures-4x\`, or turn it off in Settings �
 | Textures drawn by the game | Replaced at upload by fingerprint from `.lotex2` files, at the original size or 2x/4x/8x larger (experimental; uncompressed RGBA8 or BC1, BC3, BC4 or BC7 DDS). See [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#make-a-texture-pack-experimental) and [Modding API](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API#runtime-textures-lotex2). |
 | Game text | Translations replace the game's text by key from the JSON files the export writes, including longer text (experimental). A language pack adds a new choice to Settings → System → Game language. See [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#translate-the-games-text-experimental). |
 | Cutscene videos (movies) | Replace a cutscene picture with an H.264 MP4 named after the original video (`overlay/movies/mv_00v.mp4`). Windows only for now; see [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#replace-a-cutscene-video). |
-| Models | Character, monster and moving-object models (`SkeletalMesh`), as glTF (`.glb`) edited from the export, keeping the original skeleton and material names. See [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#replace-a-model). Map pieces and animations are not replaceable. |
+| Models | Character, monster and moving-object models (`SkeletalMesh`) and map pieces (`StaticMesh`, `StaticMeshRPG`), as glTF (`.glb`) edited from the export, keeping the original skeleton and material names; a map's baked lighting follows a new map piece. See [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#replace-a-model). Animations are not replaceable. |
 | Font files/metrics | Resource kinds and provider extension points reserved; no runtime consumers yet. |
 | Mod folders | One folder per mod: `mods/<id>/mod.ini` with a name, version and author, plus its own `overlay/` files found by name. The order in `mod-list.ini` (next to `settings.ini`), then `priority`, decides between mods. Settings → System → Mods turns mods on or off and changes their order. See [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#mod-folders-recommended). |
 | External manager overlay | Deterministic top-level `overlay/` paths that a manager orders, and an isolated resolution mode. |

@@ -1,4 +1,4 @@
-> Source: [5f5a900bd764](https://github.com/freefrank/LostOdysseyRecomp/blob/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/Asset-Inventory.md). Check the source page for feature scope.
+> Source: [75c6a508b173](https://github.com/freefrank/LostOdysseyRecomp/blob/75c6a508b17327b7f0d18ebe43559dd33224d086/docs/wiki/Asset-Inventory.md). Check the source page for feature scope.
 
 # Asset inventory
 
@@ -109,7 +109,7 @@ The UI label is an additional usage hint from export classes or path/name heuris
 - The native settings-menu `UI_MAIN_00` atlas and the texture pages used by native menu fonts, as images by key (LOTEX1).
 - The textures the game draws, by fingerprint (LOTEX2). This path works from the `--export-assets` export, not from this catalog.
 
-See [Modding](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding) for the full list. The catalog confirms only `UI_MAIN_00` as an `init` consumer; font pages remain candidates. Models, font metrics, movies and other resources still need a runtime consumer. Models and animations can be exported as glTF with `--export-assets` (see [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#models-and-animations-for-reference)); `SkeletalMesh` models can be replaced ([Replace a model](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#replace-a-model)), map pieces and animations cannot. Names containing characters unsupported by the current API retain `key_error` and an empty `mod_key`; the tool does not guess a key.
+See [Modding](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding) for the full list. The catalog confirms only `UI_MAIN_00` as an `init` consumer; font pages remain candidates. Models, font metrics, movies and other resources still need a runtime consumer. Models and animations can be exported as glTF with `--export-assets` (see [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#models-and-animations-for-reference)); `SkeletalMesh`, `StaticMesh` and `StaticMeshRPG` models can be replaced ([Replace a model](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#replace-a-model)), animations cannot. Names containing characters unsupported by the current API retain `key_error` and an empty `mod_key`; the tool does not guess a key.
 
 An FPD offset identifies the original archive extent and must not be confused with an unpacked UE3 object offset. `Default__*` templates are kept in `default_templates`; `Model` and `Terrain` are `world_geometry`; `StaticMeshRPG` is classified as models, while `SkeletalMesh_VC` is classified as `scene_actors`.
 
