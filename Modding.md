@@ -1,4 +1,4 @@
-> Source: [985336c43022](https://github.com/freefrank/LostOdysseyRecomp/blob/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/Modding.md). Check the source page for feature scope.
+> Source: [566ffbc4a978](https://github.com/freefrank/LostOdysseyRecomp/blob/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/Modding.md). Check the source page for feature scope.
 
 # Modding LostOdysseyRecomp
 
@@ -37,7 +37,7 @@ To remove the pack, delete `mods\hd-textures-4x\`, or turn it off in Settings �
 | Font files/metrics and models | Resource kinds and provider extension points reserved; no runtime consumers yet. |
 | Mod folders | One folder per mod: `mods/<id>/mod.ini` with a name, version and author, plus its own `overlay/` files found by name. The order in `mod-list.ini` (next to `settings.ini`), then `priority`, decides between mods. Settings → System → Mods turns mods on or off and changes their order. See [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#mod-folders-recommended). |
 | External manager overlay | Deterministic top-level `overlay/` paths that a manager orders, and an isolated resolution mode. |
-| Exporting original artwork | `LostOdysseyRecomp.exe --export-assets <folder>` writes your game's textures (PNG plus `index.csv` with mod keys and fingerprints), movies and text (JSON per game text file, the starting point for translations), also from an MO2 tool. Reference only; see [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#export-the-original-assets). |
+| Exporting original artwork | `LostOdysseyRecomp.exe --export-assets <folder>` writes your game's textures (PNG plus `index.csv` with mod keys and fingerprints), movies and text (JSON per game text file, the starting point for translations). With `--export-kinds models,animations` it also writes 3D models and animation sets as glTF (`.glb`), for reference only: models and animations are not replaceable. Also available from an MO2 tool. See [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#export-the-original-assets). |
 | Mod Organizer 2 | Game plugin in `tools/modding/mo2`; MO2 maps mods onto `mods/`. See [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2). |
 
 Mods do not modify `LO.fpi`, FPD archives or other imported game files. Mod packages contain data, not automatically loaded native libraries.

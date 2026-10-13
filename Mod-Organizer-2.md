@@ -1,4 +1,4 @@
-> Source: [985336c43022](https://github.com/freefrank/LostOdysseyRecomp/blob/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/Mod-Organizer-2.md). Check the source page for feature scope.
+> Source: [566ffbc4a978](https://github.com/freefrank/LostOdysseyRecomp/blob/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/Mod-Organizer-2.md). Check the source page for feature scope.
 
 # Mod Organizer 2
 
@@ -23,11 +23,11 @@ Download the files again when a new game version comes out; MO2 loads them when 
 1. Start MO2. If it does not open the instance window by itself, click the first toolbar button (**Manage Instances**) and press **Create new instance**.
 2. Choose **Create a global instance**.
 
-   ![The instance type page with Create a global instance marked](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/images/mo2/new-instance-type.webp)
+   ![The instance type page with Create a global instance marked](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/images/mo2/new-instance-type.webp)
 
 3. On **Select the game to manage**, tick **Show all supported games** and type `Lost Odyssey` in the box next to it. Click **Lost Odyssey Recomp**. "No installation found" is normal: MO2 cannot find the game by itself.
 
-   ![The game page with Show all supported games ticked and Lost Odyssey Recomp listed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/images/mo2/new-instance-game.webp)
+   ![The game page with Show all supported games ticked and Lost Odyssey Recomp listed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/images/mo2/new-instance-game.webp)
 
 4. A folder window opens. Go to your LostOdysseyRecomp folder, the one with `LostOdysseyRecomp.exe`, and press **Select Folder**. Look at the folder before you press it: the window starts in the last folder you used, which may be someone else's example or an older install.
 5. **Customize the name**: keep it or type your own, then press **Next**. Press **Next** on the profile settings page too.
@@ -38,11 +38,11 @@ Download the files again when a new game version comes out; MO2 loads them when 
 
 1. Click the second toolbar button (**Install Mod**) and choose the mod's archive (`.zip`, `.7z` or `.rar`). You can also drag the archive onto MO2's window: it then appears on the **Downloads** tab, and double-clicking it there installs it.
 
-   ![The Downloads tab with Sample-Texture-Mod.zip, status Downloaded](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/images/mo2/downloads.webp)
+   ![The Downloads tab with Sample-Texture-Mod.zip, status Downloaded](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/images/mo2/downloads.webp)
 
 2. MO2 shows **Quick Install** with a name for the mod. Change the name if you like and press **OK**.
 
-   ![The Quick Install window](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/images/mo2/quick-install.webp)
+   ![The Quick Install window](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/images/mo2/quick-install.webp)
 
 3. The mod appears in the left list. Tick its box to enable it.
 
@@ -54,7 +54,7 @@ What installs as is: mod folders (`mods/<id>/mod.ini` with `mods/<id>/overlay/..
 2. Press **Run**. Always start the game this way; starting `LostOdysseyRecomp.exe` directly loads no MO2 mods.
 3. After you enable, disable or reorder mods, close the game and press **Run** again.
 
-![MO2 with two mods enabled; the Install Mod button, the mod boxes and Run are marked](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/images/mo2/main-window.webp)
+![MO2 with two mods enabled; the Install Mod button, the mod boxes and Run are marked](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/images/mo2/main-window.webp)
 
 ## If MO2 points to the wrong folder
 
@@ -76,26 +76,29 @@ If the data folder of an instance is your game folder (step 2.6), create a new i
 
 ## Export the original assets
 
-The export tool copies the game's own textures, movies and text out of your game data. Use them as the starting point for a mod: textures to repaint or upscale, text to translate. It needs `lostodysseyrecomp_export.py` from [step 1](#1-install-the-plugins-once).
+The export tool copies the game's own textures, movies, text, 3D models and animations out of your game data. Use them as the starting point for a mod: textures to repaint or upscale, text to translate. Models and animations are for reference only. It needs `lostodysseyrecomp_export.py` from [step 1](#1-install-the-plugins-once).
 
 ### Open the tool
 
 In the menu bar, choose **Tools > Tool Plugins > Export Lost Odyssey assets**.
 
-![The Tools menu with Tool Plugins and Export Lost Odyssey assets open](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/images/mo2/tools-menu.webp)
+![The Tools menu with Tool Plugins and Export Lost Odyssey assets open](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/images/mo2/tools-menu.webp)
 
 ### Export
 
 1. Check the window:
    - **Game folder**: the folder the tool reads, normally MO2's game folder. If the window says it has no `LostOdysseyRecomp.exe`, press **Change...** and choose the folder you start the game from. The tool remembers it. This changes only the export tool: to play with mods, fix MO2's folder as in [If MO2 points to the wrong folder](#if-mo2-points-to-the-wrong-folder).
 
-     ![The Game folder warning for a folder without LostOdysseyRecomp.exe](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/images/mo2/export-game-folder.webp)
+     ![The Game folder warning for a folder without LostOdysseyRecomp.exe](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/images/mo2/export-game-folder.webp)
 
-   - **Output folder**: where the files go. The default is a new `lost-odyssey-export` folder in your MO2 instance folder. It must be a new or empty folder, outside the game folder. A full export needs about 7 GB of free space.
+   - **Output folder**: where the files go. The default is a new `lost-odyssey-export` folder in your MO2 instance folder. It must be a new or empty folder, outside the game folder. A full export needs about 7 GB of free space, and models and animations need about 6.5 GB more.
    - **Export**: tick what you need.
      - **Textures**: every texture as a PNG image (about 5.3 GB).
      - **Movies**: the CG movies as the original WMV files (about 1.7 GB).
      - **Text**: all game text as JSON files, for translations (about 33 MB).
+     - **Models**: every 3D model as a glTF `.glb` file (about 4 GB). **With textures**, on by default, also links each material's colour texture to its model.
+     - **Animations**: each animation set with the character model it moves, as a glTF `.glb` file (about 2.5 GB).
+     - Models and Animations are off by default because of their size.
    - **Filter** (optional): export only files whose path contains this text, for example `rpmenurescommon` (the menu artwork). Leave it empty to export everything.
    - **Text language**: the language of the exported text. **All languages** exports every language on your discs.
    - **Language pack**: leave it empty here. See [Make a language pack](#make-a-language-pack).
@@ -111,6 +114,7 @@ If it fails, the window shows the reason:
 | `found no game data` | The game is not set up yet, or **Game folder** is not your game folder. Start the game once from that folder and finish the first-start setup that imports your discs, or press **Change...** and choose your LostOdysseyRecomp folder. |
 | `has no LostOdysseyRecomp.exe` or `Could not start LostOdysseyRecomp.exe` | **Game folder** is not the folder that has `LostOdysseyRecomp.exe`. Press **Change...**, and fix MO2's own folder as in [If MO2 points to the wrong folder](#if-mo2-points-to-the-wrong-folder). |
 | `cannot list assets; update the game` | Your `LostOdysseyRecomp.exe` is older than the tool. Update the game. |
+| `cannot export models, animations or selections; update the game` | Your `LostOdysseyRecomp.exe` is older than the models, animations and **Export selected** options. Update the game. |
 
 ### Preview what will be exported
 
@@ -122,10 +126,12 @@ The window can list the files an export would write before you start it.
    - **Texture**: the image, with its size and format.
    - **Movie**: its name and size. Press **Play** to export that movie and open it in your video player.
    - **Text**: the first 200 lines of the JSON file.
+   - **Model** or **Animation**: its name, path and counts (vertices, triangles and bones; or sequences, tracks and frames), with an **Open model** or **Open animation** button. The button exports only that row and opens it in your default 3D viewer (Windows 3D Viewer or Blender).
    The first preview of a file takes a moment. Closing the window deletes the preview files.
 4. Double-click a row to put its path into **Filter**. **Start** then exports only that package, movie or text file.
+5. Select several rows with Ctrl or Shift, then press **Export selected (N)** to export only those rows, where N is the number selected. The button is off while **Language pack** holds an id.
 
-![The export window after a scan, filtered to rpmenurescommon_int, with a menu texture previewed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/images/mo2/export-preview.webp)
+![The export window after a scan, filtered to rpmenurescommon_int, with a menu texture previewed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/images/mo2/export-preview.webp)
 
 ### What you get
 
@@ -134,6 +140,8 @@ lost-odyssey-export/
   textures/            PNG images; index.csv lists each texture's mod key and fingerprint
   movies/              the CG movies (.wmv)
   text/                one .json file per game text file; index.csv lists them
+  models/              3D models as glTF (.glb); index.csv lists them (with Models ticked)
+  animations/          animation sets as glTF (.glb); index.csv lists them (with Animations ticked)
   export-summary.txt   how many files were exported and what was skipped
 ```
 
@@ -141,6 +149,7 @@ Next steps:
 
 - Repaint or upscale textures: [Make a texture pack](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#make-a-texture-pack-experimental).
 - Translate text: [Translate the game's text](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#translate-the-games-text-experimental).
+- Models and animations (for reference only, not replaceable yet): [Models and animations](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#models-and-animations-for-reference).
 
 The tool reads the game folder directly, not through MO2, so it exports the original game files, not your installed mods. With the DLC installed, files the DLC changes come from the DLC.
 
@@ -157,7 +166,7 @@ To translate the game into a new language:
 5. The output folder now holds a `pt-br` folder (`language.ini` and the text in `text/`) and an `original` folder. Follow [Make a language pack](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#make-a-language-pack-a-new-language) from step 2 to name, translate and try it.
 6. To share it, open the tool again, press **Clean language pack...** and choose the `pt-br` folder. The lines you translated are copied to `share/pt-br` in the output folder; zip that folder and share the ZIP. **Clean** needs the `original` folder beside `pt-br`.
 
-![The export window with Language pack pt-br and an English subtitle file previewed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/985336c430222c8166fb00cfe7f86f90711df113/docs/wiki/images/mo2/export-language-pack.webp)
+![The export window with Language pack pt-br and an English subtitle file previewed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/images/mo2/export-language-pack.webp)
 
 ## Which mod wins
 
