@@ -1,4 +1,4 @@
-> Source: [7a12c9f8791b](https://github.com/freefrank/LostOdysseyRecomp/blob/7a12c9f8791b6aa8477b8d78ef8b7c7b1a5e4ab1/docs/wiki/Modding-Validation.md). Check the source page for feature scope.
+> Source: [0b7d7ccd5f03](https://github.com/freefrank/LostOdysseyRecomp/blob/0b7d7ccd5f03a90589b356b655768fa978f9d714/docs/wiki/Modding-Validation.md). Check the source page for feature scope.
 
 # Modding validation
 
