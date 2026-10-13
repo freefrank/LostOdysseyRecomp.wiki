@@ -1,4 +1,4 @@
-> Source: [ce9384b4cf02](https://github.com/freefrank/LostOdysseyRecomp/blob/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/Modding-Validation.md). Check the source page for feature scope.
+> Source: [5f5a900bd764](https://github.com/freefrank/LostOdysseyRecomp/blob/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/Modding-Validation.md). Check the source page for feature scope.
 
 # Modding validation
 
@@ -45,7 +45,7 @@ Set up MO2 as described in [Mod Organizer 2](https://github.com/freefrank/LostOd
 1. Start the game from MO2 and check the `mods:` log line shows `overlay folder: yes`, then that the menu shows the winning mod's artwork.
 2. Swap the two mods in MO2's order and restart: the other artwork appears.
 3. Disable both and restart: the original artwork returns.
-4. Install a mod folder package through MO2 and check its id in the `mods:` line. With `--mods-mode overlay` in the executable's arguments it is ignored.
+4. Install a mod folder package through MO2 and check its id in the `mods:` line. It also loads with `--mods-mode overlay` or `standalone` in the executable's arguments.
 5. Start the game once without MO2 and check that only files really in `mods/` load.
 
 Repeat once from a game folder with a non-ASCII path. Linux and Steam Deck use copied or symlinked files instead of a virtual file system.

@@ -1,4 +1,4 @@
-> Source: [ce9384b4cf02](https://github.com/freefrank/LostOdysseyRecomp/blob/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/Mod-Organizer-2.md). Check the source page for feature scope.
+> Source: [5f5a900bd764](https://github.com/freefrank/LostOdysseyRecomp/blob/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/Mod-Organizer-2.md). Check the source page for feature scope.
 
 # Mod Organizer 2
 
@@ -23,11 +23,11 @@ Download the files again when a new game version comes out; MO2 loads them when 
 1. Start MO2. If it does not open the instance window by itself, click the first toolbar button (**Manage Instances**) and press **Create new instance**.
 2. Choose **Create a global instance**.
 
-   ![The instance type page with Create a global instance marked](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/images/mo2/new-instance-type.webp)
+   ![The instance type page with Create a global instance marked](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/images/mo2/new-instance-type.webp)
 
 3. On **Select the game to manage**, tick **Show all supported games** and type `Lost Odyssey` in the box next to it. Click **Lost Odyssey Recomp**. "No installation found" is normal: MO2 cannot find the game by itself.
 
-   ![The game page with Show all supported games ticked and Lost Odyssey Recomp listed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/images/mo2/new-instance-game.webp)
+   ![The game page with Show all supported games ticked and Lost Odyssey Recomp listed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/images/mo2/new-instance-game.webp)
 
 4. A folder window opens. Go to your LostOdysseyRecomp folder, the one with `LostOdysseyRecomp.exe`, and press **Select Folder**. Look at the folder before you press it: the window starts in the last folder you used, which may be someone else's example or an older install.
 5. **Customize the name**: keep it or type your own, then press **Next**. Press **Next** on the profile settings page too.
@@ -38,11 +38,11 @@ Download the files again when a new game version comes out; MO2 loads them when 
 
 1. Click the second toolbar button (**Install Mod**) and choose the mod's archive (`.zip`, `.7z` or `.rar`). You can also drag the archive onto MO2's window: it then appears on the **Downloads** tab, and double-clicking it there installs it.
 
-   ![The Downloads tab with Sample-Texture-Mod.zip, status Downloaded](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/images/mo2/downloads.webp)
+   ![The Downloads tab with Sample-Texture-Mod.zip, status Downloaded](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/images/mo2/downloads.webp)
 
 2. MO2 shows **Quick Install** with a name for the mod. Change the name if you like and press **OK**.
 
-   ![The Quick Install window](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/images/mo2/quick-install.webp)
+   ![The Quick Install window](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/images/mo2/quick-install.webp)
 
 3. The mod appears in the left list. Tick its box to enable it.
 
@@ -54,7 +54,7 @@ What installs as is: mod folders (`mods/<id>/mod.ini` with `mods/<id>/overlay/..
 2. Press **Run**. Always start the game this way; starting `LostOdysseyRecomp.exe` directly loads no MO2 mods.
 3. After you enable, disable or reorder mods, close the game and press **Run** again.
 
-![MO2 with two mods enabled; the Install Mod button, the mod boxes and Run are marked](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/images/mo2/main-window.webp)
+![MO2 with two mods enabled; the Install Mod button, the mod boxes and Run are marked](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/images/mo2/main-window.webp)
 
 ## If MO2 points to the wrong folder
 
@@ -82,14 +82,14 @@ The export tool copies the game's own textures, movies, text, 3D models and anim
 
 In the menu bar, choose **Tools > Tool Plugins > Export Lost Odyssey assets**.
 
-![The Tools menu with Tool Plugins and Export Lost Odyssey assets open](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/images/mo2/tools-menu.webp)
+![The Tools menu with Tool Plugins and Export Lost Odyssey assets open](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/images/mo2/tools-menu.webp)
 
 ### Export
 
 1. Check the window:
    - **Game folder**: the folder the tool reads, normally MO2's game folder. If the window says it has no `LostOdysseyRecomp.exe`, press **Change...** and choose the folder you start the game from. The tool remembers it. This changes only the export tool: to play with mods, fix MO2's folder as in [If MO2 points to the wrong folder](#if-mo2-points-to-the-wrong-folder).
 
-     ![The Game folder warning for a folder without LostOdysseyRecomp.exe](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/images/mo2/export-game-folder.webp)
+     ![The Game folder warning for a folder without LostOdysseyRecomp.exe](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/images/mo2/export-game-folder.webp)
 
    - **Output folder**: where the files go. The default is a new `lost-odyssey-export` folder in your MO2 instance folder. It must be a new or empty folder, outside the game folder. A full export needs about 7 GB of free space, and models and animations need about 6.5 GB more.
    - **Export**: tick what you need.
@@ -131,7 +131,7 @@ The window can list the files an export would write before you start it.
 4. Double-click a row to put its path into **Filter**. **Start** then exports only that package, movie or text file.
 5. Select several rows with Ctrl or Shift, then press **Export selected (N)** to export only those rows, where N is the number selected. The button is off while **Language pack** holds an id.
 
-![The export window after a scan, filtered to rpmenurescommon_int, with a menu texture previewed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/images/mo2/export-preview.webp)
+![The export window after a scan, filtered to rpmenurescommon_int, with a menu texture previewed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/images/mo2/export-preview.webp)
 
 ### What you get
 
@@ -166,7 +166,7 @@ To translate the game into a new language:
 5. The output folder now holds a `pt-br` folder (`language.ini` and the text in `text/`) and an `original` folder. Follow [Make a language pack](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#make-a-language-pack-a-new-language) from step 2 to name, translate and try it.
 6. To share it, open the tool again, press **Clean language pack...** and choose the `pt-br` folder. The lines you translated are copied to `share/pt-br` in the output folder; zip that folder and share the ZIP. **Clean** needs the `original` folder beside `pt-br`.
 
-![The export window with Language pack pt-br and an English subtitle file previewed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/images/mo2/export-language-pack.webp)
+![The export window with Language pack pt-br and an English subtitle file previewed](https://raw.githubusercontent.com/freefrank/LostOdysseyRecomp/5f5a900bd7641ba55e9c48c7994b010127691d02/docs/wiki/images/mo2/export-language-pack.webp)
 
 ## Which mod wins
 
@@ -174,7 +174,7 @@ To translate the game into a new language:
 - **Overlay packages** (`--layout overlay`): two mods that replace the same asset ship the same file path. MO2 shows the conflict, and the mod lower in MO2's left pane wins. An overlay file beats every mod folder.
 - **Language packs**: MO2's order does not matter. Only the pack picked in **Settings → System → Game language** is used.
 
-To let MO2's order decide everything, use overlay packages, open **Modify Executables** in MO2 and add `--mods-mode overlay` to the game's arguments. Mod folders are then ignored; language packs still show in Settings.
+Both layouts load together, whatever `--mods-mode` the game is started with. An overlay file wins over a mod folder for the same asset, so MO2's order decides wherever overlay packages overlap; `--mods-mode standalone` makes mod folders win instead.
 
 ## What stays outside MO2
 
