@@ -1,4 +1,4 @@
-> Source: [566ffbc4a978](https://github.com/freefrank/LostOdysseyRecomp/blob/566ffbc4a97821c4167df1085da9e02319255844/docs/wiki/Asset-Inventory.md). Check the source page for feature scope.
+> Source: [ce9384b4cf02](https://github.com/freefrank/LostOdysseyRecomp/blob/ce9384b4cf02078e37b0c2feb468ba94a2cb0841/docs/wiki/Asset-Inventory.md). Check the source page for feature scope.
 
 # Asset inventory
 
@@ -109,7 +109,7 @@ The UI label is an additional usage hint from export classes or path/name heuris
 - The native settings-menu `UI_MAIN_00` atlas and the texture pages used by native menu fonts, as images by key (LOTEX1).
 - The textures the game draws, by fingerprint (LOTEX2). This path works from the `--export-assets` export, not from this catalog.
 
-See [Modding](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding) for the full list. The catalog confirms only `UI_MAIN_00` as an `init` consumer; font pages remain candidates. Models, font metrics, movies and other resources still need a runtime consumer. Models and animations can be exported for reference as glTF with `--export-assets` (see [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#models-and-animations-for-reference)); the game cannot load replacements for them yet. Names containing characters unsupported by the current API retain `key_error` and an empty `mod_key`; the tool does not guess a key.
+See [Modding](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding) for the full list. The catalog confirms only `UI_MAIN_00` as an `init` consumer; font pages remain candidates. Models, font metrics, movies and other resources still need a runtime consumer. Models and animations can be exported as glTF with `--export-assets` (see [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#models-and-animations-for-reference)); `SkeletalMesh` models can be replaced ([Replace a model](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods#replace-a-model)), map pieces and animations cannot. Names containing characters unsupported by the current API retain `key_error` and an empty `mod_key`; the tool does not guess a key.
 
 An FPD offset identifies the original archive extent and must not be confused with an unpacked UE3 object offset. `Default__*` templates are kept in `default_templates`; `Model` and `Terrain` are `world_geometry`; `StaticMeshRPG` is classified as models, while `SkeletalMesh_VC` is classified as `scene_actors`.
 
