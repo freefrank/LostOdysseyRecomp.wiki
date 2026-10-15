@@ -1,4 +1,4 @@
-> Source: [498094d33688](https://github.com/freefrank/LostOdysseyRecomp/blob/498094d3368833ddd11bcee50f2900dbf6b63d9d/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
+> Source: [c7c7e8141b22](https://github.com/freefrank/LostOdysseyRecomp/blob/c7c7e8141b22783299914f199b493cd3ed5968e7/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
 
 # Creating and installing mods
 
@@ -340,7 +340,7 @@ The game draws text with bitmap fonts: each letter is a small picture on a textu
    python tools/modding/lo_mod.py font-glyphs my-export/pt-br --export my-fonts --ttf MyFont-Regular.ttf
    ```
 
-   For each font of the pack's base language (`rpfontscommon_int.xxx`, `rpfontsdream_int.xxx`, `rpfontstitle_int.xxx` for `int`) it writes `my-export/pt-br/fonts/<package path>/<font>.lofont` and prints how many letters it drew and at which size. The size matches the TTF's `H` to the game's `H`, then shrinks until every new letter fits the font's line height; `--scale` makes them larger or smaller, `--fonts Maru23,Meiyo18` limits the fonts. A heavier weight of the TTF reads better at the small sizes. Fonts without letters, such as `Icon`, are skipped.
+   For each font of the pack's base language (`rpfontscommon_int.xxx`, `rpfontsdream_int.xxx`, `rpfontstitle_int.xxx` for `int`) it writes `my-export/pt-br/fonts/<package path>/<font>.lofont` and prints how many letters it drew and at which size. The size matches the TTF's `H` to the game's `H`, then shrinks until every new letter fits the font's line height; `--scale` makes them larger or smaller, `--fonts Maru23,Meiyo18` limits the fonts. A heavier weight of the TTF reads better at the small sizes. A font without `H`, such as the Japanese `Yume24` (kana and kanji only), is measured by a letter it shares with a font that has one (`口`, `あ`, `ア`, a digit…): its `H` would stand where it does relative to that letter there. Fonts without letters, such as `Icon`, are skipped.
 5. Start the game with the pack selected. The log shows `[mods] font: N glyph files in M packages from language pack pt-br` and one `[mods] font <package>: <font>: … glyphs` line per font; the first start after a change rebuilds the font packages with the other mod files. The game reads its fonts once, at startup, so changed glyph files need a restart; saving the Mods page does not apply them.
 
 `language-clean` copies the pack's `fonts/` folder with the text. A letter the game's font already has keeps the game's own glyph unless `fonts/` draws it again.
