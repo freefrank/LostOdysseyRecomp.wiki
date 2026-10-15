@@ -1,4 +1,4 @@
-> Source: [e9d0337c9a52](https://github.com/freefrank/LostOdysseyRecomp/blob/e9d0337c9a524ef787adc9e0cd3b4f25b056fdf9/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
+> Source: [911c3e98c06e](https://github.com/freefrank/LostOdysseyRecomp/blob/911c3e98c06e21001096ef363a49ef5a78d39a68/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
 
 # Creating and installing mods
 
