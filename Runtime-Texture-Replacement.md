@@ -1,4 +1,4 @@
-> Source: [3278de66b15c](https://github.com/freefrank/LostOdysseyRecomp/blob/3278de66b15c59d1dcee057391f9c4c14dfec451/docs/wiki/Runtime-Texture-Replacement.md). Check the source page for feature scope.
+> Source: [498094d33688](https://github.com/freefrank/LostOdysseyRecomp/blob/498094d3368833ddd11bcee50f2900dbf6b63d9d/docs/wiki/Runtime-Texture-Replacement.md). Check the source page for feature scope.
 
 # Runtime texture replacement
 
@@ -19,4 +19,4 @@ In a test over 86 disc-1 field maps and 19 battles, 98.1% of the eligible upload
 - **Video memory.** There is no video memory budget yet, so a large pack can use a lot of video memory, especially as RGBA8. Prefer DDS payloads, which are about 4 to 8 times smaller.
 - **GPUs without BC support.** DDS replacements are skipped there and the originals stay (some Mali GPUs). RGBA8 replacements still load but need much more memory.
 - **Shimmer.** Where the game samples only the top level of a texture, a larger replacement can shimmer when it is shown smaller.
-- **Other resources.** Models, font files and metrics, and movies have no runtime consumers; adding a file for them does nothing. Fonts of the native menu are limited to their texture pages (see [Modding](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding)).
+- **Other resources.** Models and movies have their own formats, and language packs add letters to fonts (see [Modding](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding)); a texture pack does not change them. Fonts of the native menu are limited to their texture pages.
