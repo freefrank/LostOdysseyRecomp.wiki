@@ -1,4 +1,4 @@
-> Source: [493b2db7d4d5](https://github.com/freefrank/LostOdysseyRecomp/blob/493b2db7d4d5a5ac23433c94ff2680aa9a770032/docs/wiki/Modding.md). Check the source page for feature scope.
+> Source: [eb8cfcfd2553](https://github.com/freefrank/LostOdysseyRecomp/blob/eb8cfcfd2553d495be7745ee96cbe63050792b83/docs/wiki/Modding.md). Check the source page for feature scope.
 
 # Modding LostOdysseyRecomp
 
@@ -53,6 +53,7 @@ Mods are supported on the Windows build only. The Linux, macOS and Android build
 
 - [Creating mods](https://github.com/freefrank/LostOdysseyRecomp/wiki/Creating-Mods): texture packs, translations and language packs, settings-menu artwork, and how to install them.
 - [Mod Organizer 2](https://github.com/freefrank/LostOdysseyRecomp/wiki/Mod-Organizer-2): MO2 setup, the export tool, and which mod wins.
+- [Open models in Blender](https://github.com/freefrank/LostOdysseyRecomp/wiki/Open-Models-in-Blender): look at exported models and play their animations.
 - [Modding API](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API): identities, resolution, the file formats and extension points.
 - [Asset inventory](https://github.com/freefrank/LostOdysseyRecomp/wiki/Asset-Inventory): the read-only four-disc resource catalog and its counting limits.
 - [Runtime texture replacement](https://github.com/freefrank/LostOdysseyRecomp/wiki/Runtime-Texture-Replacement): what texture replacement covers and what is still open.
