@@ -1,4 +1,4 @@
-> Source: [eb8cfcfd2553](https://github.com/freefrank/LostOdysseyRecomp/blob/eb8cfcfd2553d495be7745ee96cbe63050792b83/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
+> Source: [e9d0337c9a52](https://github.com/freefrank/LostOdysseyRecomp/blob/e9d0337c9a524ef787adc9e0cd3b4f25b056fdf9/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
 
 # Creating and installing mods
 
@@ -38,7 +38,7 @@ The game finds the files under `overlay/` by name, so `mod.ini` needs no file li
 
 Zip it with `mods/` at the top of the archive: `mods/<id>/mod.ini`, `mods/<id>/overlay/...`. Players extract the archive into the game folder; Mod Organizer 2 installs it as it is. Mod folders never conflict with each other. When two of them replace the same file, the in-game mod order decides, then `priority` in `mod.ini` (see [Modding API](https://github.com/freefrank/LostOdysseyRecomp/wiki/Modding-API#order-and-mod-listini)). Changes take effect after a restart.
 
-Players manage installed mods in Settings → System → Mods. The page lists each mod with its `name`, `version` and `author`. The confirm button (A, or B if the game's confirm and cancel buttons are swapped) switches the selected mod On or Off, LB / RB move it up or down, and **Save mod list** (or Start) saves the order and offers a restart. The selected mod's `description` and folder appear in the help line. A mod with a broken `mod.ini` shows an error there with its first problem. Language packs are listed below the mods; choose one in Settings → System → Game language.
+Players manage installed mods in Settings → System → Mods. The page lists each mod with its `name`, `version` and `author`. The confirm button (A, or B if the game's confirm and cancel buttons are swapped) switches the selected mod On or Off, LB / RB move it up or down, and **Save mod list** (or Start) saves the order and applies it while the game runs: texture mods change at once, model mods from the next area you enter. Until then the help line says so. Party members' models are loaded once at startup, so a change to them needs a restart; an area the game still holds in memory, such as one you just left, can show the old models until it is loaded again. The selected mod's `description` and folder appear in the help line. A mod with a broken `mod.ini` shows an error there with its first problem. Language packs are listed below the mods; choose one in Settings → System → Game language.
 
 To turn a top-level `overlay/` folder (an overlay pack) into a mod folder without packing it again:
 
