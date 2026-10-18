@@ -1,4 +1,4 @@
-> Source: [80cfbbd1c7b4](https://github.com/freefrank/LostOdysseyRecomp/blob/80cfbbd1c7b44c0a60250e6397949cc026ca2352/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
+> Source: [ff5537f9775b](https://github.com/freefrank/LostOdysseyRecomp/blob/ff5537f9775b9028cd8f8e2186370eebe1b7ba42/docs/wiki/Creating-Mods.md). Check the source page for feature scope.
 
 # Creating and installing mods
 
@@ -327,6 +327,8 @@ A translation is either a new language that players pick in Settings (a language
 The log shows `mods: language pack pt-br (Português (Brasil), base int)` at startup, then `[mods] text: N translation files (M from language pack pt-br)` and `[mods] text: K translated files in ...`, where K counts the game files your changes went into. If `language.ini` has a mistake, the log has a `mods:` warning that names the file.
 
 The game runs as the base language underneath: voices, artwork with words in it and everything you have not translated stay in that language (English for `int`). While the pack is selected, its files replace the same files from other text mods. Players who pick another language do not see the pack.
+
+The achievement notification and **Settings → System → Achievements** take their texts from the game's title data, which has no new languages. A pack can give its own in an `achievements.ini` next to `language.ini` (UTF-8, `key=value`, `#` and `;` start comments): `heading=` for the notification's "Achievement unlocked" line, and `<id>.name=`, `<id>.unlocked=` and `<id>.locked=` for an achievement's name and its texts once earned and before. Achievement ids are 1 to 36, in the order of the Achievements page. Anything the file leaves out keeps the base language's text. Write right-to-left text in reading order: the game joins and orders the letters itself. `language-clean` copies the file as it is.
 
 ### Add letters the fonts lack
 
